@@ -37,9 +37,9 @@ def ejes(y, maximo, intervalo, unidad):
     return eje
 
 
-texto(.075, .951, "ANA  /  GESTIÓN DOCUMENTAL", 11, AZUL, True)
-texto(.075, .887, "El tiempo de atención\nse triplicó", 33, TINTA, True)
-texto(.075, .849, "Resultados del servicio de enero a junio", 13, GRIS)
+texto(.075, .969, "ANA  /  GESTIÓN DOCUMENTAL", 11, AZUL, True)
+texto(.075, .877, "El tiempo de atención\nse triplicó", 33, TINTA, True)
+texto(.075, .839, "Resultados del servicio de enero a junio", 13, GRIS)
 
 texto(.075, .775, "9 días", 42, ROJO, True)
 texto(.545, .775, "130", 34, TINTA, True)
