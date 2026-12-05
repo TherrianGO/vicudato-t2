@@ -19,35 +19,57 @@
       </nav>
     </div>
   </header>
-  <main class="shell" id="contenido">
-    <header class="hero">
-      <p class="eyebrow">Atención y memoria</p>
+  <main class="shell memory-page" id="contenido">
+    <header class="memory-heading">
       <h1>La atención supera el plazo máximo por 3 días en promedio</h1>
     </header>
     <section aria-labelledby="mensajes">
-      <h2 id="mensajes">Tres mensajes para la gerencia</h2>
-      <ol class="message-grid">
-        <li class="panel"><strong>Plazo</strong><span class="number red">8 días</span>El promedio supera por 3 días el máximo de 5.</li>
-        <li class="panel"><strong>Pendientes</strong><span class="number">1 de 4</span>Hay 300 solicitudes pendientes de las 1.200 recibidas.</li>
-        <li class="panel"><strong>Satisfacción</strong><span class="number">62 %</span>Es el resultado de satisfacción ciudadana reportado.</li>
+      <ol class="message-grid" role="list">
+        <li class="panel message-card message-plazo">
+          <h3>Tiempo promedio de atención</h3>
+          <div class="message-visual">
+            <figure class="message-comparison">
+              <figcaption>
+                <strong class="number red">8 días</strong>
+                <span class="message-comparison-scale">Escala de 0 a 10 días</span>
+              </figcaption>
+              <div class="message-bar-row">
+                <span>Máximo</span><strong>5 días</strong>
+                <span class="message-bar" aria-hidden="true"><span style="--bar-width: 50%"></span></span>
+              </div>
+              <div class="message-bar-row message-bar-average">
+                <span>Promedio</span><strong>8 días</strong>
+                <span class="message-bar" aria-hidden="true"><span style="--bar-width: 80%"></span></span>
+              </div>
+            </figure>
+          </div>
+          <p class="message-comment">El promedio supera en <strong>3 días</strong> el máximo de 5.</p>
+        </li>
+        <li class="panel message-card message-pending">
+          <h3>Pendientes</h3>
+          <div class="message-visual">
+            <p class="number">1 de cada 4</p>
+            <figure class="message-quarters">
+              <div aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              <figcaption><strong>25 %</strong> de las solicitudes recibidas</figcaption>
+            </figure>
+          </div>
+          <p class="message-comment"><strong>300 de 1.200 solicitudes</strong> están pendientes.</p>
+        </li>
+        <li class="panel message-card message-satisfaction">
+          <h3>Satisfacción</h3>
+          <div class="message-visual">
+            <div class="satisfaction-meter">
+              <svg viewBox="0 0 128 128" width="128" height="128" fill="none" stroke-width="11" aria-hidden="true" focusable="false">
+                <circle class="satisfaction-ring-track" cx="64" cy="64" r="54"/>
+                <circle class="satisfaction-ring-value" cx="64" cy="64" r="54" pathLength="100" stroke-dasharray="62 38" transform="rotate(-90 64 64)"/>
+              </svg>
+              <p class="number">62 %</p>
+            </div>
+          </div>
+          <p class="message-comment">Nivel de satisfacción ciudadana reportado.</p>
+        </li>
       </ol>
-    </section>
-    <section class="panel">
-      <h2>Cómo el tablero guía la atención</h2>
-      <dl class="explain">
-        <dt>Alerta</dt><dd>Mostrar primero los 8 días y el exceso sobre el máximo, con el mayor tamaño y un color de acento.</dd>
-        <dt>Orientación</dt><dd>Dirigir la mirada de la cifra a la marca de 5 días en la misma escala. Luego pasar a pendientes y satisfacción.</dd>
-        <dt>Control ejecutivo</dt><dd>Mantener visible el máximo y rotular los datos directamente para que la gerencia pueda concentrarse en la comparación.</dd>
-      </dl>
-    </section>
-    <section class="panel">
-      <h2>Cómo facilitar el recuerdo</h2>
-      <dl class="explain">
-        <dt>Fijación</dt><dd>Asociar cada cifra a una palabra y una interpretación.</dd>
-        <dt>Conservación</dt><dd>Repetir los mensajes al cerrar, en el mismo orden de lectura.</dd>
-        <dt>Recuperación</dt><dd>Ocultar el tablero y pedir a la gerencia que reconstruya los mensajes con las palabras «plazo», «pendientes» y «satisfacción».</dd>
-      </dl>
-      <a href="caso-2a.html">Ver el dashboard del Caso 2.a</a>
     </section>
   </main>
   <footer class="shell site-footer">Evaluación T2 - Visualización y Comunicación de Datos - José Alberto Leo Berrios</footer>
