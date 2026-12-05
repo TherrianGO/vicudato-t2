@@ -1,53 +1,250 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" class="story-document">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Historia de la ANA | vicudato-t2</title>
+  <title>Data storytelling | Visualización y Comunicación de Datos</title>
   <link rel="stylesheet" href="assets/estilos.css">
+  <script src="scripts/navegacion_historia.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="index.html">vicudato-t2</a>
+      <a class="brand" href="index.html">Visualización y Comunicación de Datos - T2</a>
       <nav aria-label="Entregas de la evaluación">
-        <a href="index.html" aria-current="page">1.a Historia</a>
-        <a href="caso-1b.html">1.b Infografía</a>
-        <a href="caso-2a.html">2.a Dashboard</a>
-        <a href="caso-2b.html">2.b Atención y memoria</a>
+        <a href="index.html" aria-current="page">Data storytelling</a>
+        <a href="caso-1b.html">Infografía</a>
+        <a href="caso-2a.html">Dashboard</a>
+        <a href="caso-2b.html">Atención y memoria</a>
       </nav>
     </div>
   </header>
-  <main class="shell" id="contenido">
-    <header class="hero">
-      <p class="eyebrow">Caso 1.a · Data storytelling</p>
-      <h1>El tiempo de atención se triplicó</h1>
+  <main class="shell story-page" id="contenido">
+    <header class="story-hero">
+      <div class="story-intro">
+        <h1>El tiempo de atención se <em>triplicó</em></h1>
+        <p class="lead">Entre enero y junio, la demanda de la ANA creció más rápido que su volumen de atención.</p>
+        <a class="story-link" href="#escenas">Ver el storyboard <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="story-chart">
+        <figcaption>Tiempo promedio de atención <span>En días</span></figcaption>
+        <ol class="story-bars" role="list" aria-label="Promedio por mes, de enero a junio">
+          <li style="--days: 3"><strong>3</strong><span class="story-bar" aria-hidden="true"></span><span>Ene.</span></li>
+          <li style="--days: 4"><strong>4</strong><span class="story-bar" aria-hidden="true"></span><span>Feb.</span></li>
+          <li style="--days: 5"><strong>5</strong><span class="story-bar" aria-hidden="true"></span><span>Mar.</span></li>
+          <li style="--days: 6"><strong>6</strong><span class="story-bar" aria-hidden="true"></span><span>Abr.</span></li>
+          <li style="--days: 7"><strong>7</strong><span class="story-bar" aria-hidden="true"></span><span>May.</span></li>
+          <li style="--days: 9"><strong>9</strong><span class="story-bar" aria-hidden="true"></span><span>Jun.</span></li>
+        </ol>
+      </figure>
     </header>
-    <p class="lead">Entre enero y junio, la demanda de la ANA creció más rápido que su volumen de atención.</p>
-    <section class="panel" aria-labelledby="historia">
-      <h2 id="historia">La historia detrás de los datos</h2>
-      <dl class="explain">
-        <dt>Contexto</dt><dd>El área de administración de la ANA registró durante seis meses cuánto ingresaba, cuánto atendía y cuánto demoraba la atención.</dd>
-        <dt>Problema</dt><dd>El equipo atendió más solicitudes cada mes, pero la demanda aumentó más rápido. La diferencia mensual entre solicitudes recibidas y atendidas pasó de 30 a 130.</dd>
-        <dt>Evidencia</dt><dd>En enero se recibieron 450 solicitudes, se atendieron 420 y el promedio fue de 3 días. En junio se recibieron 600, se atendieron 470 y el promedio llegó a 9 días.</dd>
-        <dt>Mensaje principal</dt><dd>El tiempo promedio se triplicó mientras se ampliaba la brecha mensual. La dirección debe determinar en qué etapa se demoran los expedientes.</dd>
-        <dt>Propuesta</dt><dd>Medir los tiempos de registro, asignación, revisión y cierre. Probar en un tipo de trámite un sistema con registro único, responsable asignado, seguimiento y alertas. Comparar el tiempo promedio y la brecha mensual antes y durante el piloto en periodos comparables.</dd>
+    <nav class="story-nav" aria-label="En esta página">
+      <a href="#historia" aria-current="location">Historia</a>
+      <a href="#escenas">Storyboard</a>
+      <a href="#conceptos">Conceptos</a>
+      <span class="story-progress" aria-hidden="true"></span>
+    </nav>
+    <section aria-labelledby="historia">
+      <h2 id="historia">El camino que abre el paso</h2>
+      <dl class="story-details">
+        <div>
+          <dt>Contexto</dt>
+          <dd>El área de administración de la ANA registró durante seis meses cuántas solicitudes ingresaban, cuántas atendía y cuánto demoraba la atención.</dd>
+        </div>
+        <div>
+          <dt>Problema</dt>
+          <dd>El equipo atendió más solicitudes cada mes, pero la demanda aumentó más rápido. La brecha mensual entre recibidas y atendidas pasó de <strong>30 a 130 solicitudes</strong>.</dd>
+        </div>
+        <div class="story-evidence">
+          <dd>
+            <figure class="story-comparison">
+              <figcaption>Evidencias: Solicitudes recibidas y atendidas en enero y junio</figcaption>
+              <div class="story-comparison-grid">
+                <div class="story-month">
+                  <h3>Enero</h3>
+                  <div class="story-volume">
+                    <span>Recibidas</span><strong>450</strong>
+                    <span class="story-volume-track" aria-hidden="true"><span style="--requests: 450"></span></span>
+                  </div>
+                  <div class="story-volume story-volume-attended">
+                    <span>Atendidas</span><strong>420</strong>
+                    <span class="story-volume-track" aria-hidden="true"><span style="--requests: 420"></span></span>
+                  </div>
+                </div>
+                <div class="story-month">
+                  <h3>Junio</h3>
+                  <div class="story-volume">
+                    <span>Recibidas</span><strong>600</strong>
+                    <span class="story-volume-track" aria-hidden="true"><span style="--requests: 600"></span></span>
+                  </div>
+                  <div class="story-volume story-volume-attended">
+                    <span>Atendidas</span><strong>470</strong>
+                    <span class="story-volume-track" aria-hidden="true"><span style="--requests: 470"></span></span>
+                  </div>
+                </div>
+              </div>
+            </figure>
+          </dd>
+        </div>
+        <div class="story-message">
+          <dt class="story-message-label">Mensaje principal</dt>
+          <dd>
+            <div>
+              <p class="story-message-value">De <span>3 días</span> a <strong>9 días</strong></p>
+              <p class="story-message-caption">Tiempo promedio de atención, de enero a junio</p>
+            </div>
+            <p class="story-message-insight">La espera se triplicó mientras crecía la brecha mensual. <strong>La dirección necesita identificar en qué etapa se demoran los expedientes.</strong></p>
+          </dd>
+        </div>
+        <div class="story-proposal" id="propuesta">
+          <dt>Nuestra propuesta de solución</dt>
+          <dd>
+            <p class="story-proposal-decision">Autorizar un piloto en un tipo de trámite</p>
+            <ol class="story-pilot" role="list">
+              <li>
+                <div class="story-pilot-copy">
+                  <strong>Medir por etapa</strong>
+                  <p>Medir cuánto tarda cada expediente en el registro, la asignación, la revisión y el cierre.</p>
+                </div>
+                <svg viewBox="0 0 320 148" width="320" height="148" aria-hidden="true" focusable="false">
+                  <path d="M150 72h128M165 53v-9m32 9v-9m32 9v-9m32 9v-9" fill="none" stroke="#8298b7" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M165 92v11h96V92" fill="none" stroke="#8298b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                  <g fill="#f0f5fd" stroke="#2457a7" stroke-width="3">
+                    <circle cx="165" cy="72" r="7"/><circle cx="197" cy="72" r="7"/><circle cx="229" cy="72" r="7"/><circle cx="261" cy="72" r="7"/>
+                    <circle cx="91" cy="80" r="43"/>
+                  </g>
+                  <path d="M81 25h20m-10 0v12m34 11 8-8M91 53v27l16 12" fill="none" stroke="#2457a7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="91" cy="80" r="5" fill="#a42620"/>
+                </svg>
+              </li>
+              <li>
+                <div class="story-pilot-copy">
+                  <strong>Probar el sistema</strong>
+                  <p>Probar un tipo de trámite con registro único, responsable asignado, seguimiento y alertas.</p>
+                </div>
+                <svg viewBox="0 0 320 148" width="320" height="148" aria-hidden="true" focusable="false">
+                  <rect x="52" y="27" width="216" height="94" rx="12" fill="white" stroke="#2457a7" stroke-width="3"/>
+                  <path d="M53 52h214M120 53v67m64-67v67" fill="none" stroke="#b0c4df" stroke-width="2"/>
+                  <path d="M65 40h20m8 0h5" fill="none" stroke="#2457a7" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M78 72h17m-17 12h24m-24 12h16m44-24h22m-22 12h18m-18 12h21" fill="none" stroke="#8298b7" stroke-width="4" stroke-linecap="round"/>
+                  <circle cx="225" cy="85" r="19" fill="#2457a7"/>
+                  <path d="m217 85 6 6 11-12" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </li>
+              <li>
+                <div class="story-pilot-copy">
+                  <strong>Comparar resultados</strong>
+                  <p>Comparar el tiempo promedio y la brecha mensual antes y durante el piloto para decidir si ampliar el sistema.</p>
+                </div>
+                <svg viewBox="0 0 320 148" width="320" height="148" aria-hidden="true" focusable="false">
+                  <g fill="white" stroke="#2457a7" stroke-width="3">
+                    <rect x="43" y="27" width="81" height="94" rx="10"/><rect x="196" y="27" width="81" height="94" rx="10"/>
+                  </g>
+                  <path d="M61 48h45m108 0h45" fill="none" stroke="#2457a7" stroke-width="4" stroke-linecap="round"/>
+                  <path d="M61 66h29m-29 15h45m-45 15h37m116-30h29m-29 15h45m-45 15h37" fill="none" stroke="#8298b7" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M141 65h37l-8-8m8 26h-37l8 8" fill="none" stroke="#a42620" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </li>
+            </ol>
+          </dd>
+        </div>
       </dl>
     </section>
     <section aria-labelledby="escenas">
-      <h2 id="escenas">Storyboard de cuatro escenas</h2>
-      <figure class="artwork">
-        <img src="assets/storyboard-ana.png" width="2448" height="1584" alt="Secuencia de cuatro escenas: contexto de enero, aumento de la brecha, el tiempo llega a 9 días y propuesta de probar un piloto.">
-      </figure>
-      <ol class="steps">
-        <li><strong>Contexto.</strong> Enero fija el punto de partida con 450 solicitudes recibidas, 420 atendidas y 3 días de promedio.</li>
-        <li><strong>Conflicto.</strong> Las líneas muestran cómo la diferencia entre los volúmenes mensuales crece de 30 a 130.</li>
-        <li><strong>Clímax.</strong> El gráfico resalta los 9 días que alcanzó la atención en junio.</li>
-        <li><strong>Decisión.</strong> La dirección evalúa autorizar, medir y comparar un piloto.</li>
+      <h2 id="escenas">Storyboard</h2>
+      <ol class="storyboard-grid" role="list">
+        <li class="storyboard-scene">
+          <header>
+            <p class="storyboard-stage">Contexto</p>
+            <h3>Enero marca el punto de partida</h3>
+          </header>
+          <dl class="storyboard-baseline">
+            <div><dt>Recibidas</dt><dd>450</dd></div>
+            <div><dt>Atendidas</dt><dd>420</dd></div>
+            <div><dt>Tiempo promedio</dt><dd>3 días</dd></div>
+          </dl>
+          <blockquote>«En enero, la ANA atendió 420 solicitudes y el trámite tomaba 3 días en promedio».</blockquote>
+        </li>
+        <li class="storyboard-scene">
+          <header>
+            <p class="storyboard-stage">Conflicto</p>
+            <h3>La demanda crece más rápido</h3>
+          </header>
+          <figure class="storyboard-chart storyboard-gap">
+            <figcaption>Brecha entre solicitudes recibidas y atendidas</figcaption>
+            <ol class="story-bars" role="list" aria-label="Brecha mensual de enero a junio">
+              <li style="--gap: 30"><strong>30</strong><span class="story-bar" aria-hidden="true"></span><span>Ene.</span></li>
+              <li style="--gap: 50"><strong>50</strong><span class="story-bar" aria-hidden="true"></span><span>Feb.</span></li>
+              <li style="--gap: 70"><strong>70</strong><span class="story-bar" aria-hidden="true"></span><span>Mar.</span></li>
+              <li style="--gap: 80"><strong>80</strong><span class="story-bar" aria-hidden="true"></span><span>Abr.</span></li>
+              <li style="--gap: 100"><strong>100</strong><span class="story-bar" aria-hidden="true"></span><span>May.</span></li>
+              <li style="--gap: 130"><strong>130</strong><span class="story-bar" aria-hidden="true"></span><span>Jun.</span></li>
+            </ol>
+          </figure>
+          <blockquote>«El equipo atendió más solicitudes, pero la diferencia entre lo que entraba y lo que se atendía pasó de 30 a 130».</blockquote>
+        </li>
+        <li class="storyboard-scene storyboard-climax">
+          <header>
+            <p class="storyboard-stage">Clímax</p>
+            <h3>La espera llega a 9 días</h3>
+          </header>
+          <figure class="storyboard-chart">
+            <figcaption>Tiempo promedio de atención en días</figcaption>
+            <ol class="story-bars" role="list" aria-label="Tiempo promedio de enero a junio">
+              <li style="--days: 3"><strong>3</strong><span class="story-bar" aria-hidden="true"></span><span>Ene.</span></li>
+              <li style="--days: 4"><strong>4</strong><span class="story-bar" aria-hidden="true"></span><span>Feb.</span></li>
+              <li style="--days: 5"><strong>5</strong><span class="story-bar" aria-hidden="true"></span><span>Mar.</span></li>
+              <li style="--days: 6"><strong>6</strong><span class="story-bar" aria-hidden="true"></span><span>Abr.</span></li>
+              <li style="--days: 7"><strong>7</strong><span class="story-bar" aria-hidden="true"></span><span>May.</span></li>
+              <li style="--days: 9"><strong>9</strong><span class="story-bar" aria-hidden="true"></span><span>Jun.</span></li>
+            </ol>
+          </figure>
+          <blockquote>«En junio, la atención tomó 9 días en promedio, el triple que en enero».</blockquote>
+        </li>
+        <li class="storyboard-scene storyboard-decision">
+          <header>
+            <p class="storyboard-stage">Decisión</p>
+            <h3>Autorizar un piloto</h3>
+          </header>
+          <div>
+            <ol class="storyboard-flow" role="list" aria-label="Pasos del piloto">
+              <li>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <circle cx="12" cy="12" r="8.5"/>
+                  <path d="M12 7.5V12l3 2"/>
+                </svg>
+                <span>Medir por etapa</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <rect x="5" y="3.5" width="14" height="17" rx="2"/>
+                  <path d="m8.5 12 2.3 2.3 4.7-4.7"/>
+                </svg>
+                <span>Probar el sistema</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M4 8h15l-3-3m3 3-3 3M20 16H5l3-3m-3 3 3 3"/>
+                </svg>
+                <span>Comparar resultados</span>
+              </li>
+            </ol>
+            <p class="storyboard-indicators">Se evaluarán el tiempo promedio y la brecha mensual.</p>
+          </div>
+          <blockquote>«Probemos el sistema en un tipo de trámite y usemos los resultados para decidir si conviene ampliarlo».</blockquote>
+        </li>
       </ol>
     </section>
+    <section class="story-notes" aria-labelledby="conceptos">
+      <h2 id="conceptos">Cómo se construyó la historia</h2>
+      <dl>
+        <div><dt>Datos</dt><dd>Las cifras de enero a junio sustentan el diagnóstico de la ANA.</dd></div>
+        <div><dt>Visualización</dt><dd>Los gráficos muestran cómo crecen la brecha mensual y el tiempo de atención.</dd></div>
+        <div><dt>Narrativa</dt><dd>Las cuatro escenas llevan desde el inicio del problema hasta la decisión de probar un piloto.</dd></div>
+      </dl>
+    </section>
   </main>
-  <footer class="shell site-footer">Evaluación T2, Caso 1. Estructura del relato basada en el Tema 2 (pp. 6–14 y 26–40), según el compendio.</footer>
+  <footer class="shell site-footer">Evaluación T2 - Visualización y Comunicación de Datos - José Alberto Leo Berrios</footer>
 </body>
 </html>

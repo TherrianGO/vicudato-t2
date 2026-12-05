@@ -1,4 +1,4 @@
-# vicudato-t2
+# Visualización y Comunicación de Datos
 
 Proyecto de la evaluación T2 del curso Visualización y Comunicación de Datos. Las cuatro páginas son estáticas y se conectan con enlaces relativos.
 
