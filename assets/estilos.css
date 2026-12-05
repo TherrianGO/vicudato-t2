@@ -231,7 +231,7 @@ main > section, main > figure { margin-block: 1.5rem; }
 }
 .story-proposal-decision {
   margin: 0;
-  padding: 0 var(--proposal-inset) 1.3rem;
+  padding: 0 var(--proposal-inset);
   background: #20487d;
   color: white;
   font-size: clamp(1.5rem, 3.6vw, 2.75rem);
@@ -239,6 +239,22 @@ main > section, main > figure { margin-block: 1.5rem; }
   line-height: 1.15;
   letter-spacing: -.025em;
 }
+.story-proposal-summary {
+  margin: 0;
+  padding: .5rem var(--proposal-inset) 1.3rem;
+  background: #20487d;
+  color: #d7e4f8;
+}
+.story-proposal-validation {
+  margin: 0 var(--proposal-inset) var(--proposal-inset);
+  padding-top: .8rem;
+  border-top: 1px solid var(--edge);
+  color: var(--muted);
+}
+.story-proposal-validation :is(h3, strong) { color: var(--ink); }
+.story-proposal-validation h3 { margin: 0; scroll-margin-top: 5.5rem; font-size: 1.1rem; }
+.story-proposal-validation ol { margin: 0; padding-inline-start: 1.35rem; }
+.story-proposal-validation li + li { margin-top: .35rem; }
 .story-comparison { margin: 0; }
 .story-comparison figcaption { margin-bottom: .85rem; }
 .story-comparison-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
@@ -262,27 +278,27 @@ main > section, main > figure { margin-block: 1.5rem; }
   background: var(--blue);
 }
 .story-volume-attended .story-volume-track > span { background: var(--muted); }
-.story-pilot {
+.story-process {
   display: grid;
   gap: .75rem;
   margin: 0;
   padding: var(--proposal-inset);
   list-style: none;
-  counter-reset: pilot-step;
+  counter-reset: process-step;
 }
-.story-pilot li {
+.story-process li {
   display: grid;
   grid-template-areas: "copy" "visual";
   align-items: center;
   gap: clamp(.8rem, 3vw, 2rem);
-  counter-increment: pilot-step;
+  counter-increment: process-step;
   padding: clamp(.85rem, 2.5vw, 1.45rem);
   border: 1px solid var(--edge);
   border-radius: .6rem;
   background: white;
 }
-.story-pilot-copy { grid-area: copy; }
-.story-pilot-copy > strong {
+.story-process-copy { grid-area: copy; }
+.story-process-copy > strong {
   display: flex;
   align-items: center;
   gap: .55rem;
@@ -290,8 +306,8 @@ main > section, main > figure { margin-block: 1.5rem; }
   font-size: clamp(1.12rem, 2.2vw, 1.5rem);
   line-height: 1.2;
 }
-.story-pilot-copy > strong::before {
-  content: counter(pilot-step);
+.story-process-copy > strong::before {
+  content: counter(process-step);
   display: grid;
   place-items: center;
   flex: none;
@@ -303,8 +319,8 @@ main > section, main > figure { margin-block: 1.5rem; }
   font-size: .8rem;
   font-weight: 800;
 }
-.story-pilot p { max-width: 51ch; margin: 0; color: var(--muted); }
-.story-pilot svg {
+.story-process p { max-width: 51ch; margin: 0; color: var(--muted); }
+.story-process svg {
   grid-area: visual;
   display: block;
   justify-self: center;
@@ -424,6 +440,6 @@ main > section, main > figure { margin-block: 1.5rem; }
 }
 
 @media (min-width: 45rem) {
-  .story-pilot li { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "copy visual"; }
-  .story-pilot li:nth-child(even) { grid-template-areas: "visual copy"; }
+  .story-process li { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "copy visual"; }
+  .story-process li:nth-child(even) { grid-template-areas: "visual copy"; }
 }

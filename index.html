@@ -24,7 +24,7 @@
     <header class="story-hero">
       <div class="story-intro">
         <h1>El tiempo de atención se <em>triplicó</em></h1>
-        <p class="lead">Entre enero y junio, la demanda de la ANA creció más rápido que su volumen de atención.</p>
+        <p class="lead">Entre enero y junio, la demanda de la ANA creció más rápido que su volumen de atención. La solución propuesta es gestionar cada expediente en un registro único, desde su ingreso hasta el cierre.</p>
         <a class="story-link" href="#escenas">Ver el storyboard <span aria-hidden="true">↓</span></a>
       </div>
       <figure class="story-chart">
@@ -100,12 +100,40 @@
         <div class="story-proposal" id="propuesta">
           <dt>Nuestra propuesta de solución</dt>
           <dd>
-            <p class="story-proposal-decision">Autorizar un piloto en un tipo de trámite</p>
-            <ol class="story-pilot" role="list">
+            <p class="story-proposal-decision">Implementar un registro único de expedientes</p>
+            <p class="story-proposal-summary">Cada expediente conserva el mismo código durante todo el trámite. En ese registro, el equipo puede ver quién lo tiene a cargo, en qué etapa está y cuándo vence.</p>
+            <ol class="story-process" role="list">
               <li>
-                <div class="story-pilot-copy">
-                  <strong>Medir por etapa</strong>
-                  <p>Medir cuánto tarda cada expediente en el registro, la asignación, la revisión y el cierre.</p>
+                <div class="story-process-copy">
+                  <strong>Registrar al ingreso</strong>
+                  <p>Asignar un código único al expediente y anotar cuándo ingresó y cuál es su plazo de atención.</p>
+                </div>
+                <svg viewBox="0 0 320 148" width="320" height="148" aria-hidden="true" focusable="false">
+                  <rect x="69" y="24" width="125" height="100" rx="12" fill="white" stroke="#2457a7" stroke-width="3"/>
+                  <path d="M89 47h72M89 68h47m-47 18h40m-40 18h54" fill="none" stroke="#8298b7" stroke-width="4" stroke-linecap="round"/>
+                  <path d="M179 58h58l23 21-23 21h-58a8 8 0 0 1-8-8V66a8 8 0 0 1 8-8Z" fill="#dce9fc" stroke="#2457a7" stroke-width="3" stroke-linejoin="round"/>
+                  <path d="M201 69l-4 20m14-20-4 20m-15-14h24m-26 8h24" fill="none" stroke="#2457a7" stroke-width="2.5" stroke-linecap="round"/>
+                  <circle cx="240" cy="79" r="3" fill="#2457a7"/>
+                </svg>
+              </li>
+              <li>
+                <div class="story-process-copy">
+                  <strong>Actualizar en cada etapa</strong>
+                  <p>Asignar un responsable por etapa y fechar cada cambio de estado. Enviar una alerta antes del vencimiento.</p>
+                </div>
+                <svg viewBox="0 0 320 148" width="320" height="148" aria-hidden="true" focusable="false">
+                  <rect x="52" y="27" width="216" height="94" rx="12" fill="white" stroke="#2457a7" stroke-width="3"/>
+                  <path d="M53 52h214M120 53v67m64-67v67" fill="none" stroke="#b0c4df" stroke-width="2"/>
+                  <path d="M65 40h20m8 0h5" fill="none" stroke="#2457a7" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M78 72h17m-17 12h24m-24 12h16m44-24h22m-22 12h18m-18 12h21" fill="none" stroke="#8298b7" stroke-width="4" stroke-linecap="round"/>
+                  <circle cx="225" cy="85" r="19" fill="#2457a7"/>
+                  <path d="m217 85 6 6 11-12" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </li>
+              <li>
+                <div class="story-process-copy">
+                  <strong>Cerrar y medir</strong>
+                  <p>Anotar el cierre en el mismo registro y usar las fechas guardadas para medir cuánto tomó cada etapa.</p>
                 </div>
                 <svg viewBox="0 0 320 148" width="320" height="148" aria-hidden="true" focusable="false">
                   <path d="M150 72h128M165 53v-9m32 9v-9m32 9v-9m32 9v-9" fill="none" stroke="#8298b7" stroke-width="3" stroke-linecap="round"/>
@@ -118,35 +146,16 @@
                   <circle cx="91" cy="80" r="5" fill="#a42620"/>
                 </svg>
               </li>
-              <li>
-                <div class="story-pilot-copy">
-                  <strong>Probar el sistema</strong>
-                  <p>Probar un tipo de trámite con registro único, responsable asignado, seguimiento y alertas.</p>
-                </div>
-                <svg viewBox="0 0 320 148" width="320" height="148" aria-hidden="true" focusable="false">
-                  <rect x="52" y="27" width="216" height="94" rx="12" fill="white" stroke="#2457a7" stroke-width="3"/>
-                  <path d="M53 52h214M120 53v67m64-67v67" fill="none" stroke="#b0c4df" stroke-width="2"/>
-                  <path d="M65 40h20m8 0h5" fill="none" stroke="#2457a7" stroke-width="3" stroke-linecap="round"/>
-                  <path d="M78 72h17m-17 12h24m-24 12h16m44-24h22m-22 12h18m-18 12h21" fill="none" stroke="#8298b7" stroke-width="4" stroke-linecap="round"/>
-                  <circle cx="225" cy="85" r="19" fill="#2457a7"/>
-                  <path d="m217 85 6 6 11-12" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </li>
-              <li>
-                <div class="story-pilot-copy">
-                  <strong>Comparar resultados</strong>
-                  <p>Comparar el tiempo promedio y la brecha mensual antes y durante el piloto para decidir si ampliar el sistema.</p>
-                </div>
-                <svg viewBox="0 0 320 148" width="320" height="148" aria-hidden="true" focusable="false">
-                  <g fill="white" stroke="#2457a7" stroke-width="3">
-                    <rect x="43" y="27" width="81" height="94" rx="10"/><rect x="196" y="27" width="81" height="94" rx="10"/>
-                  </g>
-                  <path d="M61 48h45m108 0h45" fill="none" stroke="#2457a7" stroke-width="4" stroke-linecap="round"/>
-                  <path d="M61 66h29m-29 15h45m-45 15h37m116-30h29m-29 15h45m-45 15h37" fill="none" stroke="#8298b7" stroke-width="3" stroke-linecap="round"/>
-                  <path d="M141 65h37l-8-8m8 26h-37l8 8" fill="none" stroke="#a42620" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </li>
             </ol>
+            <section class="story-proposal-validation" aria-labelledby="piloto">
+              <h3 id="piloto">Cómo evaluaremos la solución</h3>
+              <p>En nuestro piloto aplicaremos el registro único en un solo tipo de trámite.</p>
+              <ol>
+                <li><strong>Medir por etapa.</strong> Antes de la prueba, medir cuánto tardan el registro, la asignación, la revisión y el cierre.</li>
+                <li><strong>Aplicar el registro único.</strong> Usar el mismo código desde el ingreso hasta el cierre y registrar la fecha de cada cambio.</li>
+                <li><strong>Comparar resultados.</strong> Contrastar el tiempo promedio de atención y la brecha mensual antes y durante el piloto para decidir si conviene ampliar el registro único.</li>
+              </ol>
+            </section>
           </dd>
         </div>
       </dl>
@@ -205,34 +214,35 @@
         <li class="storyboard-scene storyboard-decision">
           <header>
             <p class="storyboard-stage">Decisión</p>
-            <h3>Autorizar un piloto</h3>
+            <h3>Implementar el registro único</h3>
           </header>
           <div>
-            <ol class="storyboard-flow" role="list" aria-label="Pasos del piloto">
+            <ol class="storyboard-flow" role="list" aria-label="Pasos del registro único">
               <li>
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                  <circle cx="12" cy="12" r="8.5"/>
-                  <path d="M12 7.5V12l3 2"/>
+                  <path d="M4 5h8l8 8-7 7-9-9Z"/>
+                  <circle cx="8.5" cy="9" r="1"/>
                 </svg>
-                <span>Medir por etapa</span>
+                <span>Registrar</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
                   <rect x="5" y="3.5" width="14" height="17" rx="2"/>
                   <path d="m8.5 12 2.3 2.3 4.7-4.7"/>
                 </svg>
-                <span>Probar el sistema</span>
+                <span>Actualizar</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                  <path d="M4 8h15l-3-3m3 3-3 3M20 16H5l3-3m-3 3 3 3"/>
+                  <circle cx="12" cy="12" r="8.5"/>
+                  <path d="M12 7.5V12l3 2"/>
                 </svg>
-                <span>Comparar resultados</span>
+                <span>Cerrar y medir</span>
               </li>
             </ol>
-            <p class="storyboard-indicators">Se evaluarán el tiempo promedio y la brecha mensual.</p>
+            <p class="storyboard-indicators">En un tipo de trámite se evaluarán el tiempo promedio y la brecha mensual.</p>
           </div>
-          <blockquote>«Probemos el sistema en un tipo de trámite y usemos los resultados para decidir si conviene ampliarlo».</blockquote>
+          <blockquote>«Sigamos cada expediente con el mismo registro desde que ingresa hasta que se cierra».</blockquote>
         </li>
       </ol>
     </section>
@@ -241,7 +251,7 @@
       <dl>
         <div><dt>Datos</dt><dd>Las cifras de enero a junio sustentan el diagnóstico de la ANA.</dd></div>
         <div><dt>Visualización</dt><dd>Los gráficos muestran cómo crecen la brecha mensual y el tiempo de atención.</dd></div>
-        <div><dt>Narrativa</dt><dd>Las cuatro escenas llevan desde el inicio del problema hasta la decisión de probar un piloto.</dd></div>
+        <div><dt>Narrativa</dt><dd>Las cuatro escenas llevan desde el inicio del problema hasta la propuesta de implementar el registro único.</dd></div>
       </dl>
     </section>
   </main>
