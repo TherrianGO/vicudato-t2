@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard gerencial | vicudato-t2</title>
+  <link rel="stylesheet" href="assets/estilos.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html">vicudato-t2</a>
+      <nav aria-label="Entregas de la evaluación">
+        <a href="index.html">1.a Historia</a>
+        <a href="caso-1b.html">1.b Infografía</a>
+        <a href="caso-2a.html" aria-current="page">2.a Dashboard</a>
+        <a href="caso-2b.html">2.b Atención y memoria</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="contenido">
+    <header class="hero">
+      <p class="eyebrow">Caso 2.a · Boceto de dashboard</p>
+      <h1>La atención tarda 8 días en promedio</h1>
+    </header>
+    <p class="lead">El tablero inicial da el mismo peso a todos los indicadores. Este rediseño pone primero el contraste con el plazo máximo y después el estado del servicio.</p>
+    <section class="dashboard" aria-label="Servicio de solicitudes administrativas">
+      <article class="panel alert">
+        <div><h2>Alerta de plazo</h2><p class="number red">8 días</p><p><strong>3 días por encima</strong> del máximo permitido.</p></div>
+        <figure class="deadline">
+          <figcaption>Tiempo promedio frente al máximo permitido</figcaption>
+          <div class="reference">Máximo 5 días</div>
+          <div class="track" role="img" aria-label="Escala de 0 a 10 días. El promedio llega a 8, con el máximo marcado en 5.">
+            <span class="allowed"></span><span class="overdue"></span><span class="threshold"></span>
+          </div>
+          <div class="scale"><span>0 días</span><span>10 días</span></div>
+        </figure>
+      </article>
+      <div class="dashboard-row">
+        <article class="panel">
+          <h2>Estado de las 1.200 solicitudes</h2>
+          <div class="stack" role="img" aria-label="Atendidas 65 %, pendientes 25 %, observadas 10 %.">
+            <span class="handled">65 %</span><span class="pending">25 %</span><span class="observed">10 %</span>
+          </div>
+          <ul class="keys">
+            <li><strong>780</strong> atendidas</li><li><strong>300</strong> pendientes</li><li><strong>120</strong> observadas</li>
+          </ul>
+        </article>
+        <article class="panel satisfaction"><h2>Satisfacción ciudadana</h2><p class="number">62 %</p><p>Resultado reportado</p></article>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>Justificación del rediseño</h2>
+      <dl class="explain">
+        <dt>Proximidad</dt><dd>La diferencia de 3 días aparece junto a la cifra principal, y el límite se rotula sobre su marca.</dd>
+        <dt>Similitud</dt><dd>Los tres estados repiten el mismo estilo de rótulo y conteo.</dd>
+        <dt>Contraste</dt><dd>El rojo, el tamaño y la negrita destacan la demora. Azul, ámbar y gris diferencian los estados, con rótulos en el mismo orden que los segmentos.</dd>
+        <dt>Continuidad</dt><dd>La alerta ocupa todo el ancho y los dos bloques inferiores alineados continúan la lectura con estados y satisfacción.</dd>
+        <dt>Simplicidad</dt><dd>Una barra con referencia, una barra apilada y una cifra resumen el servicio. El promedio por encima del límite no indica qué proporción de solicitudes lo superó.</dd>
+      </dl>
+    </section>
+  </main>
+  <footer class="shell site-footer">Evaluación T2, Caso 2. Temas 3, 4 y 5, según el compendio.</footer>
+</body>
+</html>
